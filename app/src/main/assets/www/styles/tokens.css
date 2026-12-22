@@ -1,0 +1,212 @@
+/* ==========================================================================
+ * 差点忘了 v5.0 · Apple iOS 26 Liquid Glass Optical Tokens
+ * Cold Studio Canvas (#F4F6FA / #0D0F14) × 5-Tier Liquid Glass × 6 Iridescent Skins
+ * ========================================================================== */
+:root {
+  --safe-top: 28px;
+  --safe-bottom: 18px;
+  --ime-bottom: 0px;
+
+  /* Apple Studio Cold Canvas */
+  --bg-page: #F4F6FA;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: rgba(255, 255, 255, 0.92);
+  --bg-tonal: rgba(15, 23, 42, 0.055);
+  --bg-subtle: #EDF1F7;
+  --bg-input: rgba(15, 23, 42, 0.055);
+  --bg-overlay: rgba(13, 18, 30, 0.42);
+
+  /* 5-Tier Apple Liquid Glass Surfaces (Crystalline Low-Haze Tuning) */
+  --glass-pill-bg: rgba(255, 255, 255, 0.60);
+  --glass-toolbar-bg: rgba(244, 246, 250, 0.72);
+  --glass-dock-bg: rgba(255, 255, 255, 0.46);
+  --glass-sheet-bg: rgba(250, 252, 255, 0.84);
+  --glass-dialog-bg: rgba(255, 255, 255, 0.74);
+  --glass-lens-bg: rgba(255, 255, 255, 0.74);
+  --glass-selected-row: rgba(255, 255, 255, 0.68);
+  --glass-selected-border: rgba(255, 255, 255, 0.88);
+  --glass-card-bg: rgba(255, 255, 255, 0.78);
+  --card-pill-bg: rgba(255, 255, 255, 0.56);
+  --card-pill-border: rgba(255, 255, 255, 0.72);
+  --card-rim-border: rgba(255, 255, 255, 0.62);
+  --card-track-bg: rgba(15, 23, 42, 0.12);
+  --card-mini-bg: rgba(255, 255, 255, 0.44);
+  --glass-border: rgba(255, 255, 255, 0.78);
+  --glass-border-outer: rgba(15, 23, 42, 0.075);
+  /* Crisp top-24% cool-white specular rim (zero milky wash) */
+  --glass-sheen: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.74) 0%,
+    rgba(246, 250, 255, 0.24) 11%,
+    rgba(255, 255, 255, 0.0) 24%,
+    rgba(255, 255, 255, 0.0) 100%
+  );
+  --glass-shadow: 0 12px 30px rgba(15, 23, 42, 0.095), 0 2px 8px rgba(15, 23, 42, 0.045);
+  --glass-dock-shadow: 0 10px 26px rgba(15, 23, 42, 0.088), 0 2px 7px rgba(15, 23, 42, 0.042), inset 0 1px 0 rgba(255, 255, 255, 0.86);
+
+  /* Ink & Semantic Accents (WCAG AA+/AAA) */
+  --text-primary: #111622;
+  --text-secondary: #4B5568;
+  --text-muted: #7B8498;
+  --accent: #2563EB;
+  --accent-soft: rgba(37, 99, 235, 0.11);
+  --accent-on-soft: #1D4ED8;
+  --teal: #15803D;
+  --teal-soft: rgba(21, 128, 61, 0.11);
+  --orange: #C25E0A;
+  --orange-soft: rgba(234, 88, 12, 0.12);
+  --purple: #6D28D9;
+  --purple-soft: rgba(109, 40, 217, 0.11);
+  --danger: #DC2626;
+  --danger-soft: rgba(220, 38, 38, 0.11);
+
+  /* High-contrast Charcoal CTA */
+  --ink-bg: #141824;
+  --ink-fg: #FFFFFF;
+
+  /* Hairlines & Diffused Elevation */
+  --hairline: rgba(15, 23, 42, 0.08);
+  --hairline-strong: rgba(15, 23, 42, 0.15);
+  --shadow-soft: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --shadow-card: 0 22px 44px rgba(15, 23, 42, 0.15), 0 6px 16px rgba(15, 23, 42, 0.07);
+  --shadow-sheet: 0 -12px 42px rgba(15, 23, 42, 0.14);
+
+  /* 6 Iridescent Pastel Skins (晨曦金 / 冰川蓝 / 青柠绿 / 樱桃粉 / 星云紫 / 琥珀桃) */
+  --skin-gold-bg: linear-gradient(150deg, #FFF7DA 0%, #FFE4A3 50%, #F7C272 100%);
+  --skin-gold-orb: radial-gradient(circle at 76% 74%, rgba(255, 193, 94, 0.60), transparent 62%), radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.72), transparent 55%);
+  --skin-gold-aura: rgba(247, 194, 114, 0.34);
+  --skin-gold-ink: #251C0E;
+  --skin-gold-sub: rgba(37, 28, 14, 0.68);
+
+  --skin-sky-bg: linear-gradient(150deg, #EFF5FF 0%, #CEE4FF 48%, #8DC0FC 100%);
+  --skin-sky-orb: radial-gradient(circle at 76% 72%, rgba(114, 178, 252, 0.56), transparent 60%), radial-gradient(circle at 16% 80%, rgba(226, 200, 245, 0.46), transparent 55%);
+  --skin-sky-aura: rgba(126, 184, 252, 0.32);
+  --skin-sky-ink: #131D2E;
+  --skin-sky-sub: rgba(19, 29, 46, 0.66);
+
+  --skin-mint-bg: linear-gradient(150deg, #E8FAF0 0%, #B4EBCB 48%, #DCE89A 100%);
+  --skin-mint-orb: radial-gradient(circle at 74% 72%, rgba(118, 224, 166, 0.52), transparent 60%), radial-gradient(circle at 18% 82%, rgba(242, 228, 130, 0.48), transparent 54%);
+  --skin-mint-aura: rgba(132, 224, 174, 0.32);
+  --skin-mint-ink: #12241B;
+  --skin-mint-sub: rgba(18, 36, 27, 0.66);
+
+  --skin-rose-bg: linear-gradient(150deg, #FFF0F4 0%, #FCC8D5 48%, #F79A92 100%);
+  --skin-rose-orb: radial-gradient(circle at 76% 72%, rgba(246, 148, 142, 0.55), transparent 60%), radial-gradient(circle at 16% 80%, rgba(252, 212, 168, 0.50), transparent 54%);
+  --skin-rose-aura: rgba(247, 154, 146, 0.34);
+  --skin-rose-ink: #271519;
+  --skin-rose-sub: rgba(39, 21, 25, 0.68);
+
+  --skin-violet-bg: linear-gradient(150deg, #F4F1FF 0%, #DDD0FF 48%, #A5B8FC 100%);
+  --skin-violet-orb: radial-gradient(circle at 76% 72%, rgba(164, 148, 250, 0.54), transparent 60%), radial-gradient(circle at 16% 80%, rgba(242, 191, 224, 0.48), transparent 54%);
+  --skin-violet-aura: rgba(165, 162, 252, 0.32);
+  --skin-violet-ink: #1B162C;
+  --skin-violet-sub: rgba(27, 22, 44, 0.68);
+
+  --skin-amber-bg: linear-gradient(150deg, #FFF3E8 0%, #FED4B0 48%, #F8A67C 100%);
+  --skin-amber-orb: radial-gradient(circle at 76% 72%, rgba(248, 162, 114, 0.54), transparent 60%), radial-gradient(circle at 16% 78%, rgba(178, 224, 240, 0.42), transparent 54%);
+  --skin-amber-aura: rgba(248, 166, 124, 0.34);
+  --skin-amber-ink: #261810;
+  --skin-amber-sub: rgba(38, 24, 16, 0.68);
+
+  /* Motion Curves (Apple Fluid Interfaces & Emil Kowalski) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring-menu: cubic-bezier(0.22, 1.18, 0.36, 1);
+}
+
+body.dark {
+  --bg-page: #0D0F14;
+  --bg-surface: #161922;
+  --bg-elevated: rgba(26, 30, 42, 0.94);
+  --bg-tonal: rgba(255, 255, 255, 0.08);
+  --bg-subtle: #1B1F2B;
+  --bg-input: rgba(255, 255, 255, 0.08);
+  --bg-overlay: rgba(4, 6, 12, 0.66);
+
+  --glass-pill-bg: rgba(30, 35, 48, 0.62);
+  --glass-toolbar-bg: rgba(18, 21, 30, 0.74);
+  --glass-dock-bg: rgba(24, 28, 40, 0.50);
+  --glass-sheet-bg: rgba(22, 26, 36, 0.86);
+  --glass-dialog-bg: rgba(26, 30, 42, 0.78);
+  --glass-lens-bg: rgba(255, 255, 255, 0.15);
+  --glass-selected-row: rgba(255, 255, 255, 0.11);
+  --glass-selected-border: rgba(255, 255, 255, 0.18);
+  --glass-card-bg: rgba(28, 32, 44, 0.72);
+  --card-pill-bg: rgba(255, 255, 255, 0.13);
+  --card-pill-border: rgba(255, 255, 255, 0.22);
+  --card-rim-border: rgba(255, 255, 255, 0.20);
+  --card-track-bg: rgba(255, 255, 255, 0.16);
+  --card-mini-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.20);
+  --glass-border-outer: rgba(255, 255, 255, 0.09);
+  --glass-sheen: linear-gradient(
+    180deg,
+    rgba(235, 244, 255, 0.24) 0%,
+    rgba(235, 244, 255, 0.07) 11%,
+    rgba(255, 255, 255, 0.0) 24%,
+    rgba(255, 255, 255, 0.0) 100%
+  );
+  --glass-shadow: 0 14px 34px rgba(0, 0, 0, 0.46), 0 3px 10px rgba(0, 0, 0, 0.26);
+  --glass-dock-shadow: 0 14px 34px rgba(0, 0, 0, 0.50), 0 3px 10px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+  --text-primary: #F4F7FC;
+  --text-secondary: #B1BACB;
+  --text-muted: #7C869B;
+  --accent: #60A5FA;
+  --accent-soft: rgba(96, 165, 250, 0.18);
+  --accent-on-soft: #93C5FD;
+  --teal: #4ADE80;
+  --teal-soft: rgba(74, 222, 128, 0.16);
+  --orange: #FB923C;
+  --orange-soft: rgba(251, 146, 60, 0.17);
+  --purple: #C4B5FD;
+  --purple-soft: rgba(196, 181, 253, 0.16);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.18);
+
+  --ink-bg: #F4F7FC;
+  --ink-fg: #0D0F14;
+
+  --hairline: rgba(255, 255, 255, 0.10);
+  --hairline-strong: rgba(255, 255, 255, 0.18);
+  --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 24px 48px rgba(0, 0, 0, 0.62), 0 6px 16px rgba(0, 0, 0, 0.36);
+  --shadow-sheet: 0 -14px 44px rgba(0, 0, 0, 0.66);
+
+  /* Dark-mode luminous midnight jewel skins (zero blinding white cards on #0D0F14!) */
+  --skin-gold-bg: linear-gradient(150deg, #2D2618 0%, #4A381D 52%, #6E5023 100%);
+  --skin-gold-orb: radial-gradient(circle at 76% 74%, rgba(247, 194, 114, 0.34), transparent 62%), radial-gradient(circle at 18% 22%, rgba(255, 232, 178, 0.18), transparent 55%);
+  --skin-gold-aura: rgba(247, 194, 114, 0.20);
+  --skin-gold-ink: #FDF6E7;
+  --skin-gold-sub: rgba(253, 246, 231, 0.72);
+
+  --skin-sky-bg: linear-gradient(150deg, #162035 0%, #1F3459 50%, #2C4E85 100%);
+  --skin-sky-orb: radial-gradient(circle at 76% 72%, rgba(96, 165, 250, 0.36), transparent 60%), radial-gradient(circle at 16% 80%, rgba(167, 139, 250, 0.24), transparent 55%);
+  --skin-sky-aura: rgba(96, 165, 250, 0.22);
+  --skin-sky-ink: #F0F6FF;
+  --skin-sky-sub: rgba(240, 246, 255, 0.72);
+
+  --skin-mint-bg: linear-gradient(150deg, #132820 0%, #1C4234 50%, #285C45 100%);
+  --skin-mint-orb: radial-gradient(circle at 74% 72%, rgba(74, 222, 128, 0.30), transparent 60%), radial-gradient(circle at 18% 82%, rgba(190, 242, 100, 0.20), transparent 54%);
+  --skin-mint-aura: rgba(74, 222, 128, 0.20);
+  --skin-mint-ink: #ECFDF5;
+  --skin-mint-sub: rgba(236, 253, 245, 0.72);
+
+  --skin-rose-bg: linear-gradient(150deg, #2D1820 0%, #4E2430 50%, #73313D 100%);
+  --skin-rose-orb: radial-gradient(circle at 76% 72%, rgba(248, 113, 113, 0.34), transparent 60%), radial-gradient(circle at 16% 80%, rgba(251, 146, 60, 0.22), transparent 54%);
+  --skin-rose-aura: rgba(248, 113, 113, 0.22);
+  --skin-rose-ink: #FFF1F3;
+  --skin-rose-sub: rgba(255, 241, 243, 0.74);
+
+  --skin-violet-bg: linear-gradient(150deg, #1E1A36 0%, #31285C 50%, #443980 100%);
+  --skin-violet-orb: radial-gradient(circle at 76% 72%, rgba(167, 139, 250, 0.36), transparent 60%), radial-gradient(circle at 16% 80%, rgba(244, 114, 182, 0.22), transparent 54%);
+  --skin-violet-aura: rgba(167, 139, 250, 0.22);
+  --skin-violet-ink: #F5F3FF;
+  --skin-violet-sub: rgba(245, 243, 255, 0.74);
+
+  --skin-amber-bg: linear-gradient(150deg, #2E1D15 0%, #523220 50%, #75462B 100%);
+  --skin-amber-orb: radial-gradient(circle at 76% 72%, rgba(251, 146, 60, 0.34), transparent 60%), radial-gradient(circle at 16% 78%, rgba(96, 165, 250, 0.20), transparent 54%);
+  --skin-amber-aura: rgba(251, 146, 60, 0.20);
+  --skin-amber-ink: #FFF7ED;
+  --skin-amber-sub: rgba(255, 247, 237, 0.74);
+}
