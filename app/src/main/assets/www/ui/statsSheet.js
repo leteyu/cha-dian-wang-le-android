@@ -1,5 +1,5 @@
 /**
- * Editorial Data Statistics & 7-Day Learning Trend Sheet (v4.1)
+ * Editorial Data Statistics & 7-Day Learning Trend Sheet (v5.0.1)
  * - Animated SVG circular completion ring
  * - Active learning streak badge (up to 90-day rolling dailyLogs)
  * - 4 KPI summary tiles (待办 / 已完成 / 今日到期 / 已逾期)

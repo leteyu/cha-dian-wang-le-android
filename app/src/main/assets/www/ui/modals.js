@@ -1,5 +1,5 @@
 /**
- * Complete Bottom Sheet & Modal Suite (v4.1)
+ * Complete Bottom Sheet & Modal Suite (v5.0.1)
  * - First-launch Privacy Consent Gate + Full Legal Doc Reader
  * - Collectible Pass Detail Sheet (swipe-down dismiss, progress slider, calendar, Chaoxing deep-open)
  * - Quick Add & Full Task Editor
@@ -128,7 +128,7 @@
         <div class="privacy-bullets">
           <div>• <b>100% 本地存储</b>：任务、每日统计与备份仅留在你的设备，无自建云端服务器。</div>
           <div>• <b>只读直连学习通</b>：仅在你主动登录后访问官方 HTTPS 域名同步课程任务，绝不代签或提交。</div>
-          <div>• <b>按需系统权限</b>：通知/闹钟用于截止提醒，震动用于旋钮刻度触感，日历与备份由系统调起。</div>
+          <div>• <b>按需系统权限</b>：通知/闹钟用于截止提醒，震动用于底部 Dock 切换与上滑完成的触感反馈，日历与备份由系统调起。</div>
         </div>
         <button class="btn ink" id="btn-privacy-accept">同意并继续</button>
         <button class="btn ghost" id="btn-privacy-decline">不同意并退出</button>
@@ -1078,7 +1078,7 @@
           <div class="group-card">
             <div class="setting-row">
               <span class="group-title">隐私合规与关于</span>
-              <span class="setting-desc">v5.0.0 Liquid Glass</span>
+              <span class="setting-desc">v5.0.1 Liquid Glass</span>
             </div>
             <div class="grid-2">
               <button class="btn sm ghost" id="btn-set-privacy">《隐私政策》</button>

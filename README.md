@@ -17,7 +17,7 @@
 | 签名方案 | APK Signature Scheme v2 / v3（`apksigner verify` 通过） |
 | 签名证书 | `CN=ChaDianWangLe, OU=App, O=ChaDian, L=Beijing, ST=Beijing, C=CN`（RSA 2048） |
 | 证书 SHA-256 | `38466ed67510aabf5ef6fc07c16a3ac06a66bbd810e35501822aa49ba7c55945` |
-| APK SHA-256 | `c48042b60333ae4d7f3899d95697f4976ac1523987b0eb5b0e2d742529f34eed` |
+| APK SHA-256 | `c048ea03911adc7727cdd3abdf3367a0c1f12a02de1dab8914691e457de90773` |
 
 > 仓库不包含签名密钥 `chadian-release.keystore`；如需重新打包并保持升级覆盖安装，请使用你自己的密钥并替换 `build-apk.ps1` 中的签名参数。
 

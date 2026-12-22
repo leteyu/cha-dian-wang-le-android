@@ -22,7 +22,7 @@
     },
     {
       heading: '四、Android 系统权限说明',
-      body: '1. 网络权限（INTERNET）：仅在你主动使用学习通登录/同步或开启后台定时同步时连接官方 HTTPS 服务。\n2. 通知与闹钟权限（POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / RECEIVE_BOOT_COMPLETED）：用于本地每日学习提醒、任务截止前提醒及设备重启后自动恢复提醒。\n3. 震动权限（VIBRATE）：用于在搓转底部旋钮切换卡片与上滑完成任务时提供细腻的刻度触感反馈。\n4. 系统日历与文件选择器：均通过系统标准 Intent / SAF 调起，按需授权，不后台读取其他日历或文件。'
+      body: '1. 网络权限（INTERNET）：仅在你主动使用学习通登录/同步或开启后台定时同步时连接官方 HTTPS 服务。\n2. 通知与闹钟权限（POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / RECEIVE_BOOT_COMPLETED）：用于本地每日学习提醒、任务截止前提醒及设备重启后自动恢复提醒。\n3. 震动权限（VIBRATE）：用于底部四槽 Dock 切换、卡片上滑完成等操作时的触感反馈。\n4. 系统日历与文件选择器：均通过系统标准 Intent / SAF 调起，按需授权，不后台读取其他日历或文件。'
     },
     {
       heading: '五、你的权利与数据控制',
